@@ -356,7 +356,7 @@ When a record is modified inside this table (where "modified" includes being add
 account              : mobile
 lambda function name : mobile-purchases-feast-acquisition-events-router-PROD
 cf name              : FeastAcquisitionEventsRouterLambda
-location             : typescript/src/feast/acquisition-events/google.ts
+location             : mpapi-next-gen/src/lambdas/feastAcquisitionEventsRouter.ts
 ```
 
 If the modification event is "insert", meaning that the event represents an item being inserted, and therefore a new subscription having been added to the table, then we read the subscription's id from the event and query the dynamo table to retrieve the record / subscription.
@@ -394,7 +394,7 @@ ssm parameters
 account              : mobile
 lambda function name : mobile-purchases-feast-apple-acquisition-events-PROD
 cf name              : FeastAppleAcquisitionEventsLambda
-location             : typescript/src/feast/acquisition-events/apple.ts
+location             : mpapi-next-gen/src/lambdas/feastAppleAcquisitionEvents.ts
 ```
 
 For information about storekit and the signature, see [storekit-signatures.md](./storekit-signatures.md) 
@@ -405,7 +405,7 @@ For information about storekit and the signature, see [storekit-signatures.md](.
 account              : mobile
 lambda function name : mobile-purchases-feast-google-acquisition-events-PROD
 cf name              : FeastGoogleAcquisitionEventsLambda
-location             : typescript/src/feast/acquisition-events/router.ts
+location             : mpapi-next-gen/src/lambdas/feastGoogleAcquisitionEvents.ts
 ```
 
 #### Fact Acquisition API
