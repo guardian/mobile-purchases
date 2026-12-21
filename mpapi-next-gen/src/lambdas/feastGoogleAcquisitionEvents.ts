@@ -196,6 +196,7 @@ const countryToCurrencyMap = {
 	EC: 'USD', // Ecuador - United States dollar (USD)
 	GI: 'GIP', // Gibraltar - Gibraltar Pound
 	OM: 'OMR', // Oman - Omani Rial
+	AW: 'AWG', // Aruba - Aruban florin (AWG)
 };
 
 // -----------------------------------------------------------------------------
